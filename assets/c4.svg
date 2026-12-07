@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="650" viewBox="0 0 1440 650" role="img">
+<title>C4 · компоненты серверного приложения</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#233447">
+<rect x="285" y="152" width="875" height="457" rx="0" fill="#ffffff" stroke="#285978" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="316" y="182" text-anchor="start" font-size="22" fill="#285978" font-weight="700">Серверное приложение</text>
+<text x="719" y="29" text-anchor="middle" font-size="20" fill="#233447" font-weight="700">Студент и преподаватель</text>
+<polyline points="719,36 719,58" fill="none" stroke="#526475" stroke-width="2"/>
+<polygon points="724.0,46.0 719,58 714.0,46.0" fill="#526475"/>
+<rect x="571" y="58" width="296" height="62" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="719.0" y="83.96000000000001" text-anchor="middle" font-size="19">Веб-интерфейс</text>
+<text x="719.0" y="106.96000000000001" text-anchor="middle" font-size="19">[Контейнер]</text>
+<polyline points="719,120 719,207" fill="none" stroke="#285978" stroke-width="2"/>
+<polygon points="724.0,195.0 719,207 714.0,195.0" fill="#285978"/>
+<text x="737" y="143" text-anchor="start" font-size="17" fill="#233447">действия на сайте</text>
+<rect x="583" y="207" width="272" height="73" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="719.0" y="238.46" text-anchor="middle" font-size="19" font-weight="700">Обработка запросов</text>
+<text x="719.0" y="261.46000000000004" text-anchor="middle" font-size="19" font-weight="700">[Компонент]</text>
+<polyline points="719,280 719,322 407,322 407,360" fill="none" stroke="#526475" stroke-width="2"/>
+<polygon points="412.0,348.0 407,360 402.0,348.0" fill="#526475"/>
+<rect x="312" y="360" width="190" height="84" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="407.0" y="396.96" text-anchor="middle" font-size="19">Вход и доступ</text>
+<text x="407.0" y="419.96" text-anchor="middle" font-size="19">Профиль и группы</text>
+<polyline points="407,444 407,479" fill="none" stroke="#285978" stroke-width="2"/>
+<polyline points="719,280 719,322 616,322 616,360" fill="none" stroke="#526475" stroke-width="2"/>
+<polygon points="621.0,348.0 616,360 611.0,348.0" fill="#526475"/>
+<rect x="521" y="360" width="190" height="84" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="616.0" y="396.96" text-anchor="middle" font-size="19">Приёмы</text>
+<text x="616.0" y="419.96" text-anchor="middle" font-size="19">Время и слоты</text>
+<polyline points="616,444 616,479" fill="none" stroke="#285978" stroke-width="2"/>
+<polyline points="719,280 719,322 825,322 825,360" fill="none" stroke="#526475" stroke-width="2"/>
+<polygon points="830.0,348.0 825,360 820.0,348.0" fill="#526475"/>
+<rect x="730" y="360" width="190" height="84" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="825.0" y="396.96" text-anchor="middle" font-size="19">Записи</text>
+<text x="825.0" y="419.96" text-anchor="middle" font-size="19">Бронь и перенос</text>
+<polyline points="825,444 825,479" fill="none" stroke="#285978" stroke-width="2"/>
+<polyline points="719,280 719,322 1034,322 1034,360" fill="none" stroke="#526475" stroke-width="2"/>
+<polygon points="1039.0,348.0 1034,360 1029.0,348.0" fill="#526475"/>
+<rect x="939" y="360" width="190" height="84" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="1034.0" y="396.96" text-anchor="middle" font-size="19">Результаты</text>
+<text x="1034.0" y="419.96" text-anchor="middle" font-size="19">Итоги защит</text>
+<polyline points="1034,444 1034,479" fill="none" stroke="#285978" stroke-width="2"/>
+<polyline points="407,479 1180,479 1180,428 1214,428" fill="none" stroke="#285978" stroke-width="2"/>
+<polygon points="1202.0,423.0 1214,428 1202.0,433.0" fill="#285978"/>
+<text x="829" y="470" text-anchor="middle" font-size="17" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">чтение и запись данных</text>
+<polyline points="312,401 255,401 245,401" fill="none" stroke="#285978" stroke-width="2"/>
+<polygon points="257.0,406.0 245,401 257.0,396.0" fill="#285978"/>
+<rect x="24" y="363" width="221" height="77" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<text x="134.5" y="396.62" text-anchor="middle" font-size="18">Учётные записи вуза</text>
+<text x="134.5" y="418.62" text-anchor="middle" font-size="18">[Внешняя система]</text>
+<text x="157" y="349" text-anchor="middle" font-size="17" fill="#233447">вход и профиль</text>
+<rect x="1214" y="389" width="200" height="78" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<text x="1314.0" y="422.96" text-anchor="middle" font-size="19">База данных</text>
+<text x="1314.0" y="445.96" text-anchor="middle" font-size="19">[Контейнер]</text>
+<rect x="520" y="510" width="330" height="73" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="685.0" y="541.46" text-anchor="middle" font-size="19">Уведомления</text>
+<text x="685.0" y="564.46" text-anchor="middle" font-size="19">Сообщения и напоминания</text>
+<polyline points="708,510 708,479" fill="none" stroke="#285978" stroke-width="2"/>
+<polygon points="703.0,491.0 708,479 713.0,491.0" fill="#285978"/>
+<polyline points="616,444 597,457 597,510" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="602.0,498.0 597,510 592.0,498.0" fill="#233447"/>
+<polyline points="825,444 825,510" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="830.0,498.0 825,510 820.0,498.0" fill="#233447"/>
+<text x="573" y="492" text-anchor="end" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">события приёма</text>
+<text x="840" y="501" text-anchor="start" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">данные записи</text>
+<polyline points="850,550 1214,550" fill="none" stroke="#285978" stroke-width="2"/>
+<polygon points="1202.0,545.0 1214,550 1202.0,555.0" fill="#285978"/>
+<text x="1024" y="541" text-anchor="middle" font-size="17" fill="#233447">отправка писем</text>
+<rect x="1214" y="511" width="200" height="76" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<text x="1314.0" y="544.12" text-anchor="middle" font-size="18">Почта вуза</text>
+<text x="1314.0" y="566.12" text-anchor="middle" font-size="18">[Внешняя система]</text>
+</g></svg>

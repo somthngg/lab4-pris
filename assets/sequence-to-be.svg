@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="615" viewBox="0 0 1380 615" role="img">
+<title>UML · последовательность с сайтом</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#233447">
+<rect x="52" y="355" width="1276" height="233" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="52" y="355" width="59" height="32" rx="0" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="81.5" y="376.78" text-anchor="middle" font-size="17" font-weight="700">alt</text>
+<polyline points="177,75 177,601" fill="none" stroke="#8796a2" stroke-width="1.5" stroke-dasharray="8 6"/>
+<rect x="90.5" y="18" width="173" height="56" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="177.0" y="53.14" text-anchor="middle" font-size="21" font-weight="700">Студент</text>
+<polyline points="680,75 680,601" fill="none" stroke="#8796a2" stroke-width="1.5" stroke-dasharray="8 6"/>
+<rect x="571.0" y="18" width="218" height="56" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="680.0" y="53.14" text-anchor="middle" font-size="21" font-weight="700">Сайт</text>
+<polyline points="1195,75 1195,601" fill="none" stroke="#8796a2" stroke-width="1.5" stroke-dasharray="8 6"/>
+<rect x="1082.0" y="18" width="226" height="56" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1195.0" y="53.14" text-anchor="middle" font-size="21" font-weight="700">База данных</text>
+<polyline points="53,443 1327,443" fill="none" stroke="#526475" stroke-width="1.5" stroke-dasharray="8 6"/>
+<polyline points="53,512 1327,512" fill="none" stroke="#526475" stroke-width="1.5" stroke-dasharray="8 6"/>
+<polyline points="177,115 680,115" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="668.0,110.0 680,115 668.0,120.0" fill="#233447"/>
+<text x="428.5" y="106" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Открывает список слотов</text>
+<polyline points="680,150 1195,150" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="1183.0,145.0 1195,150 1183.0,155.0" fill="#233447"/>
+<text x="937.5" y="141" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Читает доступ и состояние слотов</text>
+<polyline points="1195,185 680,185" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="692.0,190.0 680,185 692.0,180.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="937.5" y="176" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Возвращает данные приёма</text>
+<polyline points="680,218 177,218" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="189.0,223.0 177,218 189.0,213.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="428.5" y="209" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Показывает доступное время</text>
+<polyline points="177,263 680,263" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="668.0,258.0 680,263 668.0,268.0" fill="#233447"/>
+<text x="428.5" y="254" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Выбирает 14:10 и работу № 3</text>
+<polyline points="680,300 1195,300" fill="none" stroke="#233447" stroke-width="2"/>
+<polygon points="1183.0,295.0 1195,300 1183.0,305.0" fill="#233447"/>
+<text x="937.5" y="291" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Проверяет доступ и закрепляет слот</text>
+<polyline points="1195,334 680,334" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="692.0,339.0 680,334 692.0,329.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="937.5" y="325" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Возвращает итог операции</text>
+<polyline points="680,430 177,430" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="189.0,435.0 177,430 189.0,425.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="428.5" y="421" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Показывает причину отказа</text>
+<polyline points="680,498 177,498" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="189.0,503.0 177,498 189.0,493.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="428.5" y="489" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Подтверждает запись на 14:10</text>
+<polyline points="680,568 177,568" fill="none" stroke="#285978" stroke-width="2" stroke-dasharray="8 6"/>
+<polyline points="189.0,573.0 177,568 189.0,563.0" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="428.5" y="559" text-anchor="middle" font-size="19" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">Показывает отказ и свободные слоты</text>
+<text x="65" y="404" text-anchor="start" font-size="17" fill="#233447" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[нет доступа или приём закрыт]</text>
+<text x="65" y="466" text-anchor="start" font-size="17" fill="#233447" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[запись сохранена]</text>
+<text x="65" y="537" text-anchor="start" font-size="17" fill="#233447" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">[слот занят]</text>
+</g></svg>

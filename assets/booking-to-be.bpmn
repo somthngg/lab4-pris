@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="Defs_to-be" targetNamespace="https://example.org/consultation-concept">
+  <bpmn:process id="Process_to-be" name="Запись на защиту одной работы" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_to-be">
+      <bpmn:lane id="Lane_to-be_student" name="Студент">
+        <bpmn:flowNodeRef>q_start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_choose</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_to-be_system" name="Сайт">
+        <bpmn:flowNodeRef>q_check</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_access</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_book</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_free</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_retry</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_confirm</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_end</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_denied</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>q_rejected</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="q_start" name="Приём открыт">
+      <bpmn:outgoing>qf1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:userTask id="q_choose" name="Выбрать слот и указать работу">
+      <bpmn:incoming>qf1</bpmn:incoming>
+      <bpmn:incoming>qf7</bpmn:incoming>
+      <bpmn:outgoing>qf2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:serviceTask id="q_check" name="Проверить группу и статус приёма">
+      <bpmn:incoming>qf2</bpmn:incoming>
+      <bpmn:outgoing>qf3</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="q_access" name="Запись доступна?" default="qf_no_access">
+      <bpmn:incoming>qf3</bpmn:incoming>
+      <bpmn:outgoing>qf_access</bpmn:outgoing>
+      <bpmn:outgoing>qf_no_access</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="q_book" name="Закрепить слот и сохранить запись">
+      <bpmn:incoming>qf_access</bpmn:incoming>
+      <bpmn:outgoing>qf_test</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="q_free" name="Итог записи" default="qf_closed">
+      <bpmn:incoming>qf_test</bpmn:incoming>
+      <bpmn:outgoing>qf4</bpmn:outgoing>
+      <bpmn:outgoing>qf5</bpmn:outgoing>
+      <bpmn:outgoing>qf_closed</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="q_retry" name="Сообщить, что слот занят, и обновить список">
+      <bpmn:incoming>qf5</bpmn:incoming>
+      <bpmn:outgoing>qf7</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="q_confirm" name="Показать подтверждение">
+      <bpmn:incoming>qf4</bpmn:incoming>
+      <bpmn:outgoing>qf6</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="q_end" name="Запись создана">
+      <bpmn:incoming>qf6</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="q_denied" name="Показать причину отказа">
+      <bpmn:incoming>qf_no_access</bpmn:incoming>
+      <bpmn:incoming>qf_closed</bpmn:incoming>
+      <bpmn:outgoing>qf_rejected</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="q_rejected" name="Отказ в записи">
+      <bpmn:incoming>qf_rejected</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="qf1" sourceRef="q_start" targetRef="q_choose" />
+    <bpmn:sequenceFlow id="qf2" sourceRef="q_choose" targetRef="q_check" />
+    <bpmn:sequenceFlow id="qf3" sourceRef="q_check" targetRef="q_access" />
+    <bpmn:sequenceFlow id="qf_access" sourceRef="q_access" targetRef="q_book" name="Да">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">accessGranted</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="qf_no_access" sourceRef="q_access" targetRef="q_denied" name="Нет" />
+    <bpmn:sequenceFlow id="qf_test" sourceRef="q_book" targetRef="q_free" />
+    <bpmn:sequenceFlow id="qf4" sourceRef="q_free" targetRef="q_confirm" name="Записан">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">bookingCreated</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="qf5" sourceRef="q_free" targetRef="q_retry" name="Слот занят">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">slotOccupied</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="qf6" sourceRef="q_confirm" targetRef="q_end" />
+    <bpmn:sequenceFlow id="qf7" sourceRef="q_retry" targetRef="q_choose" name="Повторный выбор" />
+    <bpmn:sequenceFlow id="qf_closed" sourceRef="q_free" targetRef="q_denied" name="Приём закрыт" />
+    <bpmn:sequenceFlow id="qf_rejected" sourceRef="q_denied" targetRef="q_rejected" />
+  </bpmn:process>
+  <bpmn:collaboration id="Collab_to-be">
+    <bpmn:participant id="Pool_to-be" name="Запись на защиту одной работы" processRef="Process_to-be" />
+  </bpmn:collaboration>
+  <bpmndi:BPMNDiagram id="Diagram_to-be">
+    <bpmndi:BPMNPlane id="Plane_to-be" bpmnElement="Collab_to-be">
+      <bpmndi:BPMNShape id="Pool_to-be_di" bpmnElement="Pool_to-be" isHorizontal="true">
+        <dc:Bounds x="22" y="28" width="1528" height="583" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_to-be_student_di" bpmnElement="Lane_to-be_student" isHorizontal="true">
+        <dc:Bounds x="52" y="28" width="1498" height="157" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_to-be_system_di" bpmnElement="Lane_to-be_system" isHorizontal="true">
+        <dc:Bounds x="52" y="185" width="1498" height="426" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_start_di" bpmnElement="q_start">
+        <dc:Bounds x="115" y="100" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="65.5" y="144" width="135" height="42" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_choose_di" bpmnElement="q_choose">
+        <dc:Bounds x="214" y="82" width="190" height="72" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_check_di" bpmnElement="q_check">
+        <dc:Bounds x="415" y="286" width="178" height="78" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_access_di" bpmnElement="q_access" isMarkerVisible="true">
+        <dc:Bounds x="631" y="295" width="60" height="60" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="593.5" y="363" width="135" height="42" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_book_di" bpmnElement="q_book">
+        <dc:Bounds x="788" y="286" width="198" height="78" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_free_di" bpmnElement="q_free" isMarkerVisible="true">
+        <dc:Bounds x="1040" y="295" width="60" height="60" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1002.5" y="363" width="135" height="42" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_retry_di" bpmnElement="q_retry">
+        <dc:Bounds x="1262" y="205" width="256" height="69" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_confirm_di" bpmnElement="q_confirm">
+        <dc:Bounds x="1205" y="288" width="252" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_end_di" bpmnElement="q_end">
+        <dc:Bounds x="1482" y="307" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1461.5" y="351" width="77" height="42" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_denied_di" bpmnElement="q_denied">
+        <dc:Bounds x="1205" y="483" width="252" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="q_rejected_di" bpmnElement="q_rejected">
+        <dc:Bounds x="1482" y="502" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1461.5" y="546" width="77" height="42" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="qf1_di" bpmnElement="qf1">
+        <di:waypoint x="151" y="118" />
+        <di:waypoint x="214" y="118" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf2_di" bpmnElement="qf2">
+        <di:waypoint x="300" y="154" />
+        <di:waypoint x="300" y="325" />
+        <di:waypoint x="415" y="325" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf3_di" bpmnElement="qf3">
+        <di:waypoint x="593" y="325" />
+        <di:waypoint x="631" y="325" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf_access_di" bpmnElement="qf_access">
+        <di:waypoint x="691" y="325" />
+        <di:waypoint x="788" y="325" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="683" y="296" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf_no_access_di" bpmnElement="qf_no_access">
+        <di:waypoint x="661" y="355" />
+        <di:waypoint x="661" y="520" />
+        <di:waypoint x="1205" y="520" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="627" y="402" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf_test_di" bpmnElement="qf_test">
+        <di:waypoint x="986" y="325" />
+        <di:waypoint x="1040" y="325" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf4_di" bpmnElement="qf4">
+        <di:waypoint x="1100" y="325" />
+        <di:waypoint x="1205" y="325" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1097" y="296" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf5_di" bpmnElement="qf5">
+        <di:waypoint x="1070" y="295" />
+        <di:waypoint x="1070" y="239" />
+        <di:waypoint x="1262" y="239" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1113" y="210" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf6_di" bpmnElement="qf6">
+        <di:waypoint x="1457" y="325" />
+        <di:waypoint x="1482" y="325" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf7_di" bpmnElement="qf7">
+        <di:waypoint x="1390" y="205" />
+        <di:waypoint x="1390" y="117" />
+        <di:waypoint x="404" y="117" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="870" y="88" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf_closed_di" bpmnElement="qf_closed">
+        <di:waypoint x="1070" y="355" />
+        <di:waypoint x="1070" y="466" />
+        <di:waypoint x="1331" y="466" />
+        <di:waypoint x="1331" y="483" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1127" y="440" width="110" height="23" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="qf_rejected_di" bpmnElement="qf_rejected">
+        <di:waypoint x="1457" y="520" />
+        <di:waypoint x="1482" y="520" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

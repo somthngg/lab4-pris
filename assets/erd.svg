@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="706" viewBox="0 0 1450 706" role="img">
+<title>ERD · данные сайта</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#233447">
+<polyline points="497,97 335,97" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="474" y="87" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="362" y="87" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="419" y="87" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">учится в</text>
+<polyline points="335,60 411,60 411,10 1175,10 1175,48" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="358" y="50" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1206" y="36" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="908" y="20" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">ведёт</text>
+<polyline points="631,178 631,244" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="615" y="209" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="660" y="234" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="1040,165 994,165 994,315 762,315" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="1017" y="153" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="801" y="304" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="893" y="304" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">доступен группам</text>
+<polyline points="1330,225 1330,276" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="1313" y="246" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1360" y="266" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1..*</text>
+<polyline points="331,145 378,145 378,536 502,536" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="352" y="135" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="459" y="526" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="443" y="498" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">записывается</text>
+<polyline points="502,600 323,600" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="478" y="588" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="356" y="588" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="416" y="588" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">история</text>
+<polyline points="192,204 192,266" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="174" y="228" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="222" y="256" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<polyline points="1390,153 1423,153 1423,454 285,454 285,443" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="1408" y="140" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="315" y="440" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="1110" y="443" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">уведомления о приёме</text>
+<polyline points="936,443 936,465" fill="none" stroke="#ffffff" stroke-width="8"/>
+<polyline points="1061,365 936,365 936,560 842,560" fill="none" stroke="#285978" stroke-width="2"/>
+<text x="1011" y="354" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="884" y="549" text-anchor="middle" font-size="16" fill="#285978" font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="934" y="408" text-anchor="middle" font-size="16" fill="#233447" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">занимает</text>
+<rect x="25" y="53" width="310" height="151" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="25" y="53" width="310" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="180.0" y="81.14" text-anchor="middle" font-size="21" font-weight="700">Пользователь</text>
+<text x="39" y="117" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="39" y="139" text-anchor="start" font-size="18" fill="#233447">ID в профиле вуза, ФИО</text>
+<text x="39" y="161" text-anchor="start" font-size="18" fill="#233447">роль</text>
+<text x="39" y="183" text-anchor="start" font-size="18" fill="#233447">FK группа</text>
+<rect x="497" y="53" width="270" height="125" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="497" y="53" width="270" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="632.0" y="81.14" text-anchor="middle" font-size="21" font-weight="700">Учебная группа</text>
+<text x="511" y="117" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="511" y="139" text-anchor="start" font-size="18" fill="#233447">код, поток</text>
+<text x="511" y="161" text-anchor="start" font-size="18" fill="#233447">ID группы в вузе</text>
+<rect x="1040" y="48" width="350" height="177" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="1040" y="48" width="350" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1215.0" y="76.14" text-anchor="middle" font-size="21" font-weight="700">Приём</text>
+<text x="1054" y="112" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="1054" y="134" text-anchor="start" font-size="18" fill="#233447">FK преподаватель</text>
+<text x="1054" y="156" text-anchor="start" font-size="18" fill="#233447">предмет, дата и время</text>
+<text x="1054" y="178" text-anchor="start" font-size="18" fill="#233447">формат и статус</text>
+<text x="1054" y="200" text-anchor="start" font-size="18" fill="#233447">аудитория или ссылка</text>
+<rect x="25" y="266" width="306" height="177" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="25" y="266" width="306" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="178.0" y="294.14" text-anchor="middle" font-size="21" font-weight="700">Уведомление</text>
+<text x="39" y="330" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="39" y="352" text-anchor="start" font-size="18" fill="#233447">FK получатель, FK приём</text>
+<text x="39" y="374" text-anchor="start" font-size="18" fill="#233447">тип события, текст</text>
+<text x="39" y="396" text-anchor="start" font-size="18" fill="#233447">время показа на сайте</text>
+<text x="39" y="418" text-anchor="start" font-size="18" fill="#233447">статус отправки по почте</text>
+<rect x="497" y="244" width="265" height="99" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="497" y="244" width="265" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="629.5" y="272.14" text-anchor="middle" font-size="21" font-weight="700">Доступ группы</text>
+<text x="511" y="308" text-anchor="start" font-size="18" fill="#233447">PK, FK приём</text>
+<text x="511" y="330" text-anchor="start" font-size="18" fill="#233447">PK, FK группа</text>
+<rect x="1061" y="276" width="329" height="151" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="1061" y="276" width="329" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1225.5" y="304.14" text-anchor="middle" font-size="21" font-weight="700">Слот</text>
+<text x="1075" y="340" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="1075" y="362" text-anchor="start" font-size="18" fill="#233447">FK приём</text>
+<text x="1075" y="384" text-anchor="start" font-size="18" fill="#233447">время начала</text>
+<text x="1075" y="406" text-anchor="start" font-size="18" fill="#233447">время конца</text>
+<rect x="25" y="505" width="298" height="125" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="25" y="505" width="298" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="174.0" y="533.14" text-anchor="middle" font-size="21" font-weight="700">История результата</text>
+<text x="39" y="569" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="39" y="591" text-anchor="start" font-size="18" fill="#233447">FK запись</text>
+<text x="39" y="613" text-anchor="start" font-size="18" fill="#233447">отметка, время изменения</text>
+<rect x="502" y="495" width="340" height="151" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<rect x="502" y="495" width="340" height="42" rx="0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="672.0" y="523.14" text-anchor="middle" font-size="21" font-weight="700">Запись</text>
+<text x="516" y="559" text-anchor="start" font-size="18" fill="#233447">PK id</text>
+<text x="516" y="581" text-anchor="start" font-size="18" fill="#233447">FK студент, FK слот</text>
+<text x="516" y="603" text-anchor="start" font-size="18" fill="#233447">название работы, статус</text>
+<text x="516" y="625" text-anchor="start" font-size="18" fill="#233447">ключ запроса</text>
+</g></svg>

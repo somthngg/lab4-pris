@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="694" viewBox="0 0 1430 694" role="img">
+<title>UML · варианты использования</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#233447">
+<rect x="163" y="26" width="1104" height="540" rx="0" fill="#ffffff" stroke="#526475" stroke-width="2"/>
+<text x="715" y="58" text-anchor="middle" font-size="24" fill="#233447" font-weight="700">Университетский сайт записи на защиту</text>
+<polyline points="96,266 217,121" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="381.0" cy="121.0" rx="164.0" ry="31.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="381.0" y="127.8" text-anchor="middle" font-size="20">Посмотреть очередь</text>
+<polyline points="96,277 217,213" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="381.0" cy="213.0" rx="164.0" ry="31.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="381.0" y="219.8" text-anchor="middle" font-size="20">Записаться на защиту</text>
+<polyline points="96,288 217,305" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="381.0" cy="305.0" rx="164.0" ry="31.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="381.0" y="311.8" text-anchor="middle" font-size="20">Перенести запись</text>
+<polyline points="96,299 217,397" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="381.0" cy="397.0" rx="164.0" ry="31.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="381.0" y="403.8" text-anchor="middle" font-size="20">Отменить запись</text>
+<polyline points="96,310 217,489" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="381.0" cy="489.0" rx="164.0" ry="31.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="381.0" y="495.8" text-anchor="middle" font-size="20">Изменить название работы</text>
+<polyline points="1328,266 1210,124" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="1047.5" cy="124.0" rx="162.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1047.5" y="118.80000000000001" text-anchor="middle" font-size="20">Открыть приём и</text>
+<text x="1047.5" y="142.8" text-anchor="middle" font-size="20">выбрать группы</text>
+<polyline points="1328,280 1210,232" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="1047.5" cy="232.0" rx="162.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1047.5" y="238.8" text-anchor="middle" font-size="20">Отменить приём</text>
+<polyline points="1328,294 1210,340" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="1047.5" cy="340.0" rx="162.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1047.5" y="334.8" text-anchor="middle" font-size="20">Посмотреть список</text>
+<text x="1047.5" y="358.8" text-anchor="middle" font-size="20">и результаты</text>
+<polyline points="1328,308 1210,448" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="1047.5" cy="448.0" rx="162.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="1047.5" y="454.8" text-anchor="middle" font-size="20">Выставить результат</text>
+<polyline points="83,340 173,529 624,529 624,502" fill="none" stroke="#526475" stroke-width="2"/>
+<polyline points="70,340 133,551 796,551 796,502" fill="none" stroke="#526475" stroke-width="2"/>
+<polyline points="1350,340 1246,529 670,529 670,502" fill="none" stroke="#526475" stroke-width="2"/>
+<polyline points="624,502 624,578" fill="none" stroke="#526475" stroke-width="2"/>
+<polyline points="796,502 796,578" fill="none" stroke="#526475" stroke-width="2"/>
+<polyline points="96,260 151,82 701,82 701,140" fill="none" stroke="#526475" stroke-width="2"/>
+<ellipse cx="701.0" cy="171.5" rx="151.0" ry="31.5" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
+<text x="701.0" y="166.3" text-anchor="middle" font-size="20">Посмотреть результат</text>
+<text x="701.0" y="190.3" text-anchor="middle" font-size="20">защиты</text>
+<ellipse cx="646.5" cy="468.0" rx="89.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="646.5" y="462.96" text-anchor="middle" font-size="19">Войти через</text>
+<text x="646.5" y="485.96" text-anchor="middle" font-size="19">аккаунт вуза</text>
+<ellipse cx="806.5" cy="468.0" rx="62.5" ry="34.0" fill="#eaf2f8" stroke="#526475" stroke-width="2"/>
+<text x="806.5" y="463.28" text-anchor="middle" font-size="17">Получить</text>
+<text x="806.5" y="484.28" text-anchor="middle" font-size="17">уведомление</text>
+<circle cx="75.0" cy="259" r="10" fill="#ffffff" stroke="#526475" stroke-width="2"/><path d="M75.0,269 v32 m-21,-19 h42 m-21,19 l-16,24 m16,-24 l16,24" fill="none" stroke="#526475" stroke-width="2"/>
+<text x="75" y="229" text-anchor="middle" font-size="19" fill="#233447" font-weight="700">Студент</text>
+<circle cx="1350.0" cy="259" r="10" fill="#ffffff" stroke="#526475" stroke-width="2"/><path d="M1350.0,269 v32 m-21,-19 h42 m-21,19 l-16,24 m16,-24 l16,24" fill="none" stroke="#526475" stroke-width="2"/>
+<text x="1350" y="229" text-anchor="middle" font-size="19" fill="#233447" font-weight="700">Преподаватель</text>
+<circle cx="624.0" cy="589" r="10" fill="#ffffff" stroke="#526475" stroke-width="2"/><path d="M624.0,599 v32 m-21,-19 h42 m-21,19 l-16,24 m16,-24 l16,24" fill="none" stroke="#526475" stroke-width="2"/>
+<text x="624" y="677" text-anchor="middle" font-size="19" fill="#233447" font-weight="700">Вход вуза</text>
+<circle cx="796.0" cy="589" r="10" fill="#ffffff" stroke="#526475" stroke-width="2"/><path d="M796.0,599 v32 m-21,-19 h42 m-21,19 l-16,24 m16,-24 l16,24" fill="none" stroke="#526475" stroke-width="2"/>
+<text x="796" y="677" text-anchor="middle" font-size="19" fill="#233447" font-weight="700">Почта вуза</text>
+</g></svg>
