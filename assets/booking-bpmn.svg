@@ -60,14 +60,12 @@
 <text x="1390.0" y="257.46000000000004" text-anchor="middle" font-size="19">и обновить список</text>
 <rect x="1205" y="288" width="252" height="74" rx="9" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
 <text x="1331.0" y="331.46" text-anchor="middle" font-size="19">Показать подтверждение</text>
-<ellipse cx="1500.0" cy="325.0" rx="18.0" ry="18.0" fill="#ffffff" stroke="#233447" stroke-width="2"/>
-<ellipse cx="1500.0" cy="325.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#233447" stroke-width="2"/>
+<ellipse cx="1500.0" cy="325.0" rx="18.0" ry="18.0" fill="#ffffff" stroke="#233447" stroke-width="6"/>
 <text x="1500.0" y="366" text-anchor="middle" font-size="17" fill="#233447">Запись</text>
 <text x="1500.0" y="387" text-anchor="middle" font-size="17" fill="#233447">создана</text>
 <rect x="1205" y="483" width="252" height="74" rx="9" fill="#f3f6f8" stroke="#526475" stroke-width="2"/>
 <text x="1331.0" y="526.46" text-anchor="middle" font-size="19">Показать причину отказа</text>
-<ellipse cx="1500.0" cy="520.0" rx="18.0" ry="18.0" fill="#ffffff" stroke="#233447" stroke-width="2"/>
-<ellipse cx="1500.0" cy="520.0" rx="15.0" ry="15.0" fill="#ffffff" stroke="#233447" stroke-width="2"/>
+<ellipse cx="1500.0" cy="520.0" rx="18.0" ry="18.0" fill="#ffffff" stroke="#233447" stroke-width="6"/>
 <text x="1500.0" y="561" text-anchor="middle" font-size="17" fill="#233447">Отказ</text>
 <text x="1500.0" y="582" text-anchor="middle" font-size="17" fill="#233447">в записи</text>
 </g></svg>
